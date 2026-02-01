@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FortiKey - Ultimate Password Tool</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🔑</text></svg>">
+</head>
+<body>
+
+<!-- Header / Navbar -->
+<header>
+    <nav>
+        <div class="logo">FortiKey</div>
+        <ul class="nav-links">
+            <li><button class="tab-btn active" onclick="openTab('analyze', this)">Analyze</button></li>
+            <li><button class="tab-btn" onclick="openTab('generate', this)">Generate</button></li>
+            <li><button class="tab-btn" onclick="openTab('tips', this)">Tips</button></li>
+            <li><button class="tab-btn" onclick="openTab('about', this)">About</button></li>
+        </ul>
+    </nav>
+    <div class="hero">
+        <h1>FortiKey 🔑</h1>
+        <p>Your ultimate companion for strong and secure passwords</p>
+    </div>
+</header>
+
+<!-- Main Section -->
+<main class="section">
+
+  <!-- Analyze Password -->
+  <div id="analyze" class="tab-content active">
+    <div class="card">
+        <h2>🔍 Analyze Password Strength</h2>
+        <input type="text" id="passwordInput" placeholder="Enter your password">
+        <button id="analyzeBtn" class="btn-primary">Analyze</button>
+        <p id="strengthResult"></p>
+        <ul id="strengthTips"></ul>
+    </div>
+  </div>
+
+  <!-- Generate Password -->
+  <div id="generate" class="tab-content">
+    <div class="card">
+        <h2>🛠 Generate Strong Password</h2>
+        <label>Choose password length:</label>
+        <input type="number" id="pwdLength" value="12" min="6" max="32">
+        <button id="generateBtn" class="btn-primary">Generate Password</button>
+        <input type="text" id="generatedPassword" readonly>
+        <button id="copyBtn" class="btn-secondary">Copy to Clipboard</button>
+    </div>
+  </div>
+
+  <!-- Password Tips -->
+  <div id="tips" class="tab-content">
+    <div class="card">
+        <h2>💡 Password Security Tips</h2>
+        <ul>
+            <li>Use at least 12 characters in your password</li>
+            <li>Include uppercase and lowercase letters</li>
+            <li>Add numbers and special characters</li>
+            <li>Do not reuse passwords across sites</li>
+            <li>Enable 2FA whenever possible</li>
+            <li>Consider a password manager for convenience</li>
+        </ul>
+    </div>
+  </div>
+
+  <!-- About -->
+  <div id="about" class="tab-content">
+    <div class="card">
+        <h2>About FortiKey</h2>
+        <p>FortiKey is a client-side password tool that helps you analyze password strength, generate secure passwords, and learn best practices for online security.</p>
+        <p>No data is sent anywhere. Everything runs in your browser.</p>
+        <p>Built with ❤️ for security enthusiasts and beginners alike.</p>
+    </div>
+  </div>
+
+</main>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 FortiKey | <a href="https://github.com/MOULYA1210" target="_blank">GitHub</a> | Made with 🔑 & ❤️</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

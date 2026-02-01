@@ -1,0 +1,169 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Root colors */
+:root {
+    --bg-main: #121212;
+    --bg-card: #1f1f1f;
+    --primary: #ff6b6b;
+    --secondary: #f1faee;
+    --accent: #4ecdc4;
+    --text-main: #f8f9fa;
+    --text-muted: #cfd8dc;
+}
+
+/* Body */
+body {
+    background: linear-gradient(135deg, #121212, #1f1f1f);
+    color: var(--text-main);
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 40px;
+    background: rgba(31,31,31,0.9);
+    backdrop-filter: blur(6px);
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.nav-links {
+    display: flex;
+    gap: 12px;
+}
+
+.tab-btn {
+    padding: 8px 20px;
+    background: transparent;
+    border: 2px solid var(--primary);
+    border-radius: 25px;
+    color: var(--primary);
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tab-btn.active,
+.tab-btn:hover {
+    background: var(--primary);
+    color: var(--secondary);
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    color: var(--accent);
+}
+
+.hero p {
+    color: var(--text-muted);
+    margin-top: 8px;
+}
+
+/* Section */
+.section {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Card */
+.card {
+    background: var(--bg-card);
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Inputs & Buttons */
+input[type="text"], input[type="number"] {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background: #2b2b2b;
+    color: var(--text-main);
+}
+
+input[readonly] {
+    background: #2b2b2b;
+    color: var(--accent);
+}
+
+button.btn-primary {
+    padding: 12px 20px;
+    border-radius: 8px;
+    border: none;
+    background: var(--primary);
+    color: var(--secondary);
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+button.btn-primary:hover {
+    background: var(--accent);
+    color: var(--bg-card);
+}
+
+button.btn-secondary {
+    padding: 10px 18px;
+    border-radius: 8px;
+    border: none;
+    background: var(--accent);
+    color: var(--bg-card);
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* Tab Content */
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* List style */
+ul {
+    padding-left: 20px;
+    list-style: disc;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #1b1b1b;
+    color: var(--text-muted);
+    margin-top: 60px;
+}
+
+footer a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
